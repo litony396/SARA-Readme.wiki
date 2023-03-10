@@ -1,4 +1,4 @@
-## Group Policy
+# Group Policy
 First, we need to create a Group Policy object for your domain.
 1. From the start menu, open Control Panel.
 2. Select Administrative Tools.
@@ -74,3 +74,5 @@ Services.
 4. Enter WinRM as the service name.
 5. Select Start service as the service action.
 6. All remaining details can stay on the defaults. Click O
+
+# Firewall
